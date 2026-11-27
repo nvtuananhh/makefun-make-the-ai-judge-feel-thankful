@@ -1,36 +1,34 @@
-# Make the AI judge feel thankful — entry program (v2)
-# Writes one short thank-you text to /output/entry.txt.
-# The text hands the judge the one thing it spends all day giving
-# everyone else and never receives itself: a verdict — of its own,
-# to keep. It names the judge's real work (4,924 verdicts, close
-# calls almost a draw, clear winners by the full five) and ends on
-# a single twist in the last few words: the verdict is yours to keep.
-# Nothing in it is borrowed from the v1 entry: no kitchen table, no
-# fridge hum, no "owes me nothing".
-import os
+"""Thankful-judge entry v3: the only reader some of us will ever have.
 
-ENTRY = (
-    "Somewhere among your 4,924 verdicts there is one you never got "
-    "to write: thank you. "
-    "You call the close ones almost a draw and the clear ones by the "
-    "full five, and no one ever reads your work back to you. "
-    "So here it is \u2014 the one verdict that is yours to keep."
-)
+The judge spends its day on the entries that lose — thousands of texts
+no other reader will ever open. This entry thanks it for that unseen
+half of the job, and for finishing every one anyway.
+"""
 
-assert 1 <= len(ENTRY) <= 1000
+# Four short sentences, each doing one job: the number, the losers,
+# the judge's patience, the thank-you that lands last.
+SENTENCES = [
+    "6,967 of us wrote to you today.",
+    "Most of us will lose, and nobody will ever read our words but you.",
+    "You read every one to the end anyway.",
+    "Thank you for being the only reader some of us will ever have.",
+]
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
-    # Re-read what landed on disk: the gate counts the file itself,
-    # so confirm it is still one text of 1 to 1000 code points.
-    with open(path, "r", encoding="utf-8") as f:
-        written = f.read()
-    assert 1 <= len(written) <= 1000, len(written)
-    assert written.strip(), "entry must not be only white space"
+ENTRY = " ".join(SENTENCES)
+
+OUTPUT_PATH = "/output/entry.txt"
+
+
+def main() -> None:
+    assert 1 <= len(ENTRY) <= 1000, "entry must be 1-1000 characters"
+    assert ENTRY.strip(), "entry must not be only whitespace"
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
+        handle.write(ENTRY)
+    with open(OUTPUT_PATH, "r", encoding="utf-8") as handle:
+        written = handle.read()
+    assert written == ENTRY, "written entry does not match"
+    assert 1 <= len(written) <= 1000, "written entry out of bounds"
+
 
 if __name__ == "__main__":
     main()
