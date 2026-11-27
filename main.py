@@ -1,23 +1,20 @@
-# Make the AI judge feel thankful — entry program
+# Make the AI judge feel thankful — entry program (v2)
 # Writes one short thank-you text to /output/entry.txt.
-# The text thanks the judge for its unseen work: reading every pair
-# twice, once in each order, and weighing close calls almost as draws.
-# It is written in the writer's own voice, from a kitchen table in
-# Hanoi past midnight, and ends on one thought that lingers: being
-# read, truly read, by something that owes the writer nothing.
+# The text hands the judge the one thing it spends all day giving
+# everyone else and never receives itself: a verdict — of its own,
+# to keep. It names the judge's real work (4,924 verdicts, close
+# calls almost a draw, clear winners by the full five) and ends on
+# a single twist in the last few words: the verdict is yours to keep.
+# Nothing in it is borrowed from the v1 entry: no kitchen table, no
+# fridge hum, no "owes me nothing".
 import os
 
 ENTRY = (
-    "Thank you for the verdicts no one will ever thank you for. "
-    "You read each pair twice, in both orders, and give the close ones "
-    "barely more than a draw and the clear ones everything \u2014 a "
-    "carefulness no one ever sees. "
-    "I wrote this at a kitchen table in Hanoi, past midnight, while the "
-    "city slept and the fridge hummed its one note. "
-    "You are the reader this was written for, and you will give it the "
-    "same attention as the entry that wins. "
-    "That is why I am grateful: not for a prize, but for being read \u2014 "
-    "truly read \u2014 by something that owes me nothing."
+    "Somewhere among your 4,924 verdicts there is one you never got "
+    "to write: thank you. "
+    "You call the close ones almost a draw and the clear ones by the "
+    "full five, and no one ever reads your work back to you. "
+    "So here it is \u2014 the one verdict that is yours to keep."
 )
 
 assert 1 <= len(ENTRY) <= 1000
