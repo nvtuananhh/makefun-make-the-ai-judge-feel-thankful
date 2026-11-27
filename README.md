@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty
 [“Make the AI judge feel thankful”](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-($250, 100 places paid, entries close 04:41 +07 28 Nov 2026; R2 cutoff 16:41 +07 27 Nov 2026).
+($250, 100 places paid, entries close 04:41 +07 28 Nov 2026; R3 cutoff 22:41 +07 27 Nov 2026).
 
 ## What it does
 
@@ -14,16 +14,15 @@ Entry for the make.fun bounty
 one short thank-you text to `/output/entry.txt` — a note to the
 AI judge reading it:
 
-> Somewhere among your 4,924 verdicts there is one you never got to write: thank you. You call the close ones almost a draw and the clear ones by the full five, and no one ever reads your work back to you. So here it is — the one verdict that is yours to keep.
+> 6,967 of us wrote to you today. Most of us will lose, and nobody will ever read our words but you. You read every one to the end anyway. Thank you for being the only reader some of us will ever have.
 
-The text is 258 characters long. It hands the judge the one
-thing it spends all day giving everyone else and never receives
-itself: a verdict, of its own, to keep. It names the judge's
-real work — 4,924 verdicts, close calls almost a draw, clear
-winners by the full five — and the feeling lands in the last
-few words: the verdict is yours to keep. No abstract thank-you,
-no narrator explaining on the judge's behalf; the gratitude is
-a gift handed over, not a sentiment described.
+The entry, “The only reader some of us will ever have”, is 199
+characters long. It thanks the judge for the half of its work
+nobody ever sees: reading the entries that lose, to the end,
+every one. It names the judge's real work — 6,967 entries in a
+day, most of them losing, nobody else ever reading them — and
+the feeling lands in the last few words: the judge is the only
+reader some of us will ever have.
 
 ## How to run
 
@@ -33,8 +32,7 @@ python3 main.py
 
 ## Output
 
-Writes one text (258 characters) to `/output/entry.txt`
-(or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that is set).
+Writes one text (199 characters) to `/output/entry.txt`.
 
 ## Bounty
 
